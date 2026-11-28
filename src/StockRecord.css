@@ -1,0 +1,271 @@
+
+.stock-page {
+  width: 100%;
+  padding: 10px 4px 30px;
+  color: #183b29;
+  box-sizing: border-box;
+}
+
+.stock-heading {
+  padding: 26px;
+  margin-bottom: 24px;
+  border-radius: 20px;
+  background: linear-gradient(120deg, #e2f4e7, #f4fbf5);
+  border: 1px solid #d5ead9;
+}
+
+.stock-eyebrow {
+  color: #23844b;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.stock-heading h1 {
+  margin: 10px 0 8px;
+  color: #145b32;
+  font-size: clamp(25px, 4vw, 34px);
+  font-weight: 800;
+}
+
+.stock-heading p {
+  margin: 0;
+  color: #64806c;
+  font-size: 14px;
+}
+
+.stock-form-card {
+  padding: 25px;
+  background: white;
+  border: 1px solid #e2ece4;
+  border-radius: 19px;
+  box-shadow: 0 7px 24px rgba(22, 75, 39, 0.06);
+}
+
+.stock-tabs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.stock-tabs button {
+  padding: 15px;
+  border: 1px solid #dce9df;
+  border-radius: 12px;
+  background: #f5faf6;
+  color: #54705c;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.stock-tabs button.active.in {
+  background: #e3f5e8;
+  border-color: #8bc99d;
+  color: #176b36;
+}
+
+.stock-tabs button.active.out {
+  background: #fff0e9;
+  border-color: #efb59b;
+  color: #bd542b;
+}
+
+.stock-form-card form label {
+  display: block;
+  margin: 17px 0 8px;
+  color: #31543b;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.stock-form-card input,
+.stock-form-card select {
+  width: 100%;
+  min-height: 47px;
+  box-sizing: border-box;
+  padding: 12px 14px;
+  border: 1px solid #dce8df;
+  border-radius: 11px;
+  outline: none;
+  background: #fbfdfb;
+  color: #183b29;
+  font: inherit;
+  font-size: 14px;
+}
+
+.stock-form-card input:focus,
+.stock-form-card select:focus {
+  border-color: #58a975;
+  box-shadow: 0 0 0 3px rgba(55, 151, 84, 0.10);
+}
+
+.stock-available {
+  margin-top: 13px;
+  padding: 13px 15px;
+  border-radius: 11px;
+  background: #edf8ef;
+  color: #326644;
+  font-size: 14px;
+}
+
+.stock-fields {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+
+.stock-submit {
+  width: 100%;
+  margin-top: 24px;
+  padding: 15px;
+  border: 0;
+  border-radius: 12px;
+  background: linear-gradient(110deg, #18834a, #12633a);
+  color: white;
+  font-size: 15px;
+  font-weight: 800;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.stock-submit:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 7px 16px rgba(24, 131, 74, 0.18);
+}
+
+.stock-submit:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.stock-message {
+  margin-top: 17px;
+  padding: 13px;
+  border-radius: 10px;
+  background: #eaf7ed;
+  color: #176b36;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.stock-empty {
+  padding: 22px;
+  border-radius: 12px;
+  background: #f6faf7;
+  color: #718477;
+  text-align: center;
+  font-size: 14px;
+}
+
+.stock-history-title {
+  margin: 30px 0 17px;
+  color: #195d35;
+  font-size: 21px;
+  font-weight: 800;
+}
+
+.stock-history {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.stock-record {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 17px;
+  background: white;
+  border: 1px solid #e6eee7;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(22, 75, 39, 0.035);
+}
+
+.stock-record-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 43px;
+  height: 43px;
+  border-radius: 13px;
+  font-size: 23px;
+  font-weight: 800;
+}
+
+.stock-record-icon.in {
+  background: #e3f5e8;
+  color: #19723b;
+}
+
+.stock-record-icon.out {
+  background: #fff0e9;
+  color: #c35c32;
+}
+
+.stock-record-info {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  min-width: 0;
+  flex: 1;
+}
+
+.stock-record-info strong {
+  color: #254a30;
+  font-size: 14px;
+  overflow-wrap: anywhere;
+}
+
+.stock-record-info span,
+.stock-record-info small {
+  color: #819087;
+  font-size: 12px;
+}
+
+.stock-record-qty {
+  font-size: 14px;
+  font-weight: 800;
+  text-align: right;
+}
+
+.stock-record-qty.in {
+  color: #168044;
+}
+
+.stock-record-qty.out {
+  color: #c45b35;
+}
+
+@media (max-width: 600px) {
+  .stock-heading {
+    padding: 20px;
+  }
+
+  .stock-form-card {
+    padding: 17px;
+  }
+
+  .stock-fields {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  .stock-record {
+    gap: 10px;
+    padding: 13px;
+  }
+
+  .stock-record-icon {
+    width: 37px;
+    height: 37px;
+  }
+
+  .stock-record-qty {
+    font-size: 12px;
+  }
+}

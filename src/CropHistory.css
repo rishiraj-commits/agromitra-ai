@@ -1,0 +1,129 @@
+
+.crop-history {
+  width: 100%;
+  color: #213b2b;
+}
+
+.history-hero {
+  background: linear-gradient(120deg, #176943, #3da36a);
+  color: white;
+  padding: 28px;
+  border-radius: 18px;
+  margin-bottom: 22px;
+}
+
+.history-hero h1 {
+  margin: 12px 0;
+  font-size: 28px;
+}
+
+.history-hero p {
+  color: #e3f6e9;
+}
+
+.history-panel {
+  background: white;
+  border: 1px solid #dfe9e2;
+  border-radius: 16px;
+  padding: 24px;
+  margin-bottom: 20px;
+}
+
+.history-panel h2 {
+  margin: 0 0 20px;
+  font-size: 21px;
+}
+
+.history-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.crop-history label {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 18px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.crop-history input,
+.crop-history select,
+.crop-history textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 12px;
+  border: 1px solid #d2e1d7;
+  border-radius: 9px;
+  background: white;
+  color: #243c2d;
+  font: inherit;
+  font-weight: normal;
+}
+
+.history-save {
+  padding: 13px 22px;
+  background: #198754;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.history-message {
+  color: #176c40;
+  margin-top: 12px;
+}
+
+.history-records {
+  display: grid;
+  gap: 14px;
+}
+
+.history-record {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  padding: 18px;
+  border-radius: 12px;
+  background: #f5faf6;
+  border: 1px solid #dfece2;
+}
+
+.history-record h3 {
+  margin: 0 0 10px;
+}
+
+.history-record p {
+  margin: 7px 0;
+  color: #52675a;
+  overflow-wrap: anywhere;
+}
+
+.history-record button {
+  align-self: flex-start;
+  padding: 9px 13px;
+  border: 1px solid #f0caca;
+  border-radius: 8px;
+  background: #fff0f0;
+  color: #b52b2b;
+  cursor: pointer;
+}
+
+@media (max-width: 650px) {
+  .history-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .history-hero,
+  .history-panel {
+    padding: 20px;
+  }
+
+  .history-record {
+    flex-direction: column;
+  }
+}

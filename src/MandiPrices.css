@@ -1,0 +1,142 @@
+
+.mandi-page {
+  width: 100%;
+  color: #213b2a;
+}
+
+.mandi-hero {
+  background: linear-gradient(120deg, #176943, #3aa36a);
+  color: white;
+  padding: 28px;
+  border-radius: 18px;
+  margin-bottom: 22px;
+}
+
+.mandi-hero h1 {
+  font-size: 28px;
+  margin: 12px 0;
+}
+
+.mandi-hero p {
+  color: #e4f6e9;
+}
+
+.mandi-panel {
+  background: white;
+  border: 1px solid #dfe9e2;
+  padding: 24px;
+  border-radius: 16px;
+  margin-bottom: 22px;
+}
+
+.mandi-panel h2 {
+  margin: 0 0 18px;
+}
+
+.mandi-note {
+  background: #fff6e4;
+  color: #805c1d;
+  padding: 12px;
+  border-radius: 9px;
+  margin-bottom: 18px;
+}
+
+.mandi-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.mandi-page label {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.mandi-page input,
+.mandi-page select {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 12px;
+  border: 1px solid #d3e2d7;
+  border-radius: 9px;
+  font: inherit;
+  background: white;
+  color: #203b2b;
+}
+
+.mandi-save {
+  margin-top: 22px;
+  background: #198754;
+  color: white;
+  border: none;
+  padding: 13px 22px;
+  border-radius: 10px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.mandi-message {
+  color: #176b40;
+  margin-top: 12px;
+}
+
+.mandi-search {
+  margin-bottom: 20px;
+}
+
+.mandi-list {
+  display: grid;
+  gap: 14px;
+}
+
+.mandi-card {
+  display: flex;
+  justify-content: space-between;
+  gap: 18px;
+  padding: 20px;
+  background: #f6faf7;
+  border: 1px solid #dfebe3;
+  border-radius: 12px;
+}
+
+.mandi-card h3 {
+  margin: 0 0 10px;
+}
+
+.mandi-card p {
+  color: #52695a;
+  margin: 8px 0;
+}
+
+.mandi-card strong {
+  font-size: 20px;
+  color: #198754;
+}
+
+.mandi-card button {
+  align-self: flex-start;
+  background: #fff0f0;
+  color: #b52a2a;
+  border: 1px solid #f1caca;
+  border-radius: 8px;
+  padding: 9px 13px;
+  cursor: pointer;
+}
+
+@media (max-width: 650px) {
+  .mandi-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .mandi-card {
+    flex-direction: column;
+  }
+
+  .mandi-hero,
+  .mandi-panel {
+    padding: 20px;
+  }
+}

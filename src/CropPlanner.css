@@ -1,0 +1,151 @@
+
+.crop-planner {
+  width: 100%;
+  color: #1d3929;
+}
+
+.crop-planner-header {
+  background: linear-gradient(120deg, #166b43, #39a16c);
+  color: white;
+  padding: 30px;
+  border-radius: 18px;
+  margin-bottom: 22px;
+}
+
+.crop-planner-header span {
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.crop-planner-header h1 {
+  margin: 12px 0;
+  font-size: 30px;
+}
+
+.crop-planner-header p {
+  color: #e7f7eb;
+}
+
+.crop-planner-panel {
+  background: white;
+  border: 1px solid #e0eae3;
+  border-radius: 16px;
+  padding: 25px;
+  margin-bottom: 22px;
+}
+
+.crop-planner-panel h2 {
+  font-size: 21px;
+  margin: 0 0 22px;
+}
+
+.crop-planner-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.crop-planner label {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 18px;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.crop-planner input,
+.crop-planner select,
+.crop-planner textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 12px;
+  border: 1px solid #d4e1d8;
+  border-radius: 9px;
+  font: inherit;
+  font-weight: normal;
+  background: white;
+  color: #253a2c;
+}
+
+.crop-planner input:focus,
+.crop-planner select:focus,
+.crop-planner textarea:focus {
+  outline: 2px solid #69bc8c;
+  border-color: #29995e;
+}
+
+.crop-planner-save {
+  background: #198754;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  padding: 13px 25px;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.crop-planner-save:hover {
+  background: #12683e;
+}
+
+.crop-planner-message {
+  margin-top: 15px;
+  color: #176b40;
+  font-weight: 600;
+}
+
+.crop-planner-empty {
+  color: #758479;
+}
+
+.crop-planner-list {
+  display: grid;
+  gap: 15px;
+}
+
+.crop-planner-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 15px;
+  padding: 20px;
+  border: 1px solid #dfebe2;
+  background: #f8fcf9;
+  border-radius: 12px;
+}
+
+.crop-planner-card h3 {
+  margin: 0 0 12px;
+}
+
+.crop-planner-card p {
+  margin: 7px 0;
+  color: #53675a;
+  overflow-wrap: anywhere;
+}
+
+.crop-planner-delete {
+  background: #fff0f0;
+  border: 1px solid #f3cece;
+  color: #b62b2b;
+  padding: 9px 13px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+@media (max-width: 650px) {
+  .crop-planner-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .crop-planner-header,
+  .crop-planner-panel {
+    padding: 20px;
+  }
+
+  .crop-planner-card {
+    flex-direction: column;
+  }
+}

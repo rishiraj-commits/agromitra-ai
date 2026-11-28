@@ -1,0 +1,267 @@
+
+.secondary {
+  margin-top: 10px;
+  background: #e8f5e9;
+  color: #1b5e20;
+  border: 1px solid #a5d6a7;
+}
+
+.secondary:hover {
+  background: #c8e6c9;
+}
+
+.feature {
+  background: #f1f8e9;
+  padding: 13px;
+  margin-top: 10px;
+  border-radius: 8px;
+  text-align: left;
+  color: #245b28;
+}
+
+/* AgroMitra AI dashboard */
+
+.agro-layout {
+  display: flex;
+  min-height: 100vh;
+  background: #f5f8f4;
+  color: #183628;
+  text-align: left;
+}
+
+.agro-sidebar {
+  width: 250px;
+  flex-shrink: 0;
+  background: #103e2b;
+  color: white;
+  padding: 28px 18px;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+}
+
+.agro-brand {
+  font-size: 23px;
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+.agro-sidebar-caption {
+  color: #a8c8b5;
+  font-size: 10px;
+  letter-spacing: 1.5px;
+  margin: 12px 0 36px;
+}
+
+.agro-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.agro-nav button {
+  width: 100%;
+  border: none;
+  background: transparent;
+  color: #dcece2;
+  padding: 14px;
+  border-radius: 11px;
+  text-align: left;
+  font-size: 14px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.agro-nav button:hover,
+.agro-nav button.active {
+  background: #268b58;
+  color: white;
+}
+
+.agro-nav button span {
+  font-size: 20px;
+}
+
+.agro-sidebar-bottom {
+  margin-top: auto;
+  font-size: 12px;
+  color: #b6d4c1;
+}
+
+.agro-content {
+  flex: 1;
+  min-width: 0;
+  padding: 30px;
+  box-sizing: border-box;
+}
+
+.agro-topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 30px;
+}
+
+.agro-eyebrow {
+  font-size: 11px;
+  color: #268b58;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.agro-topbar h2 {
+  margin: 5px 0 0;
+  font-size: 25px;
+}
+
+.agro-user {
+  background: white;
+  padding: 12px 17px;
+  border-radius: 12px;
+  font-size: 14px;
+}
+
+.agro-hero {
+  background: linear-gradient(110deg, #146d43, #34a367);
+  color: white;
+  border-radius: 20px;
+  padding: 35px;
+}
+
+.agro-hero > span {
+  font-size: 11px;
+  letter-spacing: 1px;
+}
+
+.agro-hero h1 {
+  font-size: clamp(26px, 4vw, 37px);
+  margin: 14px 0;
+}
+
+.agro-hero p {
+  max-width: 570px;
+  line-height: 1.7;
+  color: #e6f8ed;
+}
+
+.agro-hero small {
+  display: block;
+  margin-top: 16px;
+}
+
+.agro-section-title {
+  font-size: 21px;
+  margin: 30px 0 18px;
+}
+
+.agro-tool-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.agro-tool-card {
+  background: white;
+  color: #193c29;
+  border: 1px solid #e3ede5;
+  border-radius: 16px;
+  padding: 24px;
+  text-align: left;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.agro-tool-card:hover {
+  transform: translateY(-3px);
+  border-color: #79c596;
+}
+
+.agro-tool-card > span {
+  font-size: 32px;
+}
+
+.agro-tool-card h3 {
+  margin: 17px 0 8px;
+  font-size: 17px;
+}
+
+.agro-tool-card p {
+  color: #718278;
+  font-size: 13px;
+}
+
+.agro-info,
+.agro-placeholder {
+  margin-top: 24px;
+  padding: 25px;
+  background: #e8f5eb;
+  border-radius: 16px;
+}
+
+.agro-info h3,
+.agro-placeholder h2 {
+  margin-top: 0;
+}
+
+.agro-info p,
+.agro-placeholder p {
+  line-height: 1.7;
+  color: #526f5b;
+}
+
+.agro-info button {
+  border: none;
+  background: #198754;
+  color: white;
+  border-radius: 10px;
+  padding: 12px 18px;
+  cursor: pointer;
+}
+
+@media (max-width: 900px) {
+  .agro-tool-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 650px) {
+  .agro-layout {
+    flex-direction: column;
+  }
+
+  .agro-sidebar {
+    width: 100%;
+    padding: 18px;
+  }
+
+  .agro-nav {
+    flex-direction: row;
+    overflow-x: auto;
+  }
+
+  .agro-nav button {
+    width: auto;
+    flex-shrink: 0;
+    white-space: nowrap;
+  }
+
+  .agro-sidebar-bottom,
+  .agro-sidebar-caption {
+    display: none;
+  }
+
+  .agro-content {
+    padding: 18px;
+  }
+
+  .agro-tool-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .agro-hero {
+    padding: 24px;
+  }
+}
